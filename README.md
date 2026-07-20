@@ -128,6 +128,7 @@ Useful resources and dependencies that are used in Space Portfolio.
 - [eslint](https://www.npmjs.com/package/eslint): ^10.7.0
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.2.10
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^12.42.2
+- [hls.js](https://www.npmjs.com/package/hls.js): ^1.6.16
 - [next](https://www.npmjs.com/package/next): 16.2.10
 - [postcss](https://www.npmjs.com/package/postcss): ^8
 - [react](https://www.npmjs.com/package/react): 19.2.7
