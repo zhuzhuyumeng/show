@@ -19,7 +19,7 @@ export const Navbar = () => {
         >
           <Image
             src="/logo.png"
-            alt="Logo"
+            alt="xiaozhuboli 标志"
             width={70}
             height={70}
             draggable={false}
@@ -48,7 +48,7 @@ export const Navbar = () => {
               rel="noreferrer noopener"
               className="cursor-pointer hover:text-[rgb(112,66,248)] transition"
             >
-              Source Code
+              源代码
             </Link>
           </div>
         </div>
@@ -72,7 +72,7 @@ export const Navbar = () => {
           className="md:hidden text-white focus:outline-none text-4xl"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
-          ☰
+          <span className="sr-only">打开导航菜单</span>☰
         </button>
       </div>
 
@@ -98,7 +98,7 @@ export const Navbar = () => {
               className="cursor-pointer hover:text-[rgb(112,66,248)] transition text-center"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              Source Code
+              源代码
             </Link>
           </div>
 

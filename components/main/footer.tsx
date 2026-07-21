@@ -30,7 +30,7 @@ export const Footer = () => {
         </div>
 
         <div className="mb-[20px] text-[15px] text-center">
-          &copy; xiaozhuboli {new Date().getFullYear()} Inc. All rights reserved.
+          &copy; xiaozhuboli {new Date().getFullYear()}。保留所有权利。
         </div>
       </div>
     </div>

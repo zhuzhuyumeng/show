@@ -259,23 +259,23 @@ export const OTHER_SKILL = [
 
 export const PROJECTS = [
   {
-    title: "Modern Next.js 14 Portfolio",
+    title: "现代化 Next.js 14 作品集",
     description:
-      'Embark on a journey through my professional evolution with the "Modern Next.js Portfolio" - a dynamic showcase of my skills, experiences, and passion for web development. Crafted with precision and powered by Next.js, this portfolio is more than just a static display; it\'s an immersive experience that reflects the cutting edge of modern web technologies.',
+      "通过这套现代化 Next.js 作品集，了解我的专业成长历程。它动态展示了我的技能、经验与对 Web 开发的热情，不仅是静态陈列，更是一段融合前沿 Web 技术的沉浸式体验。",
     image: "/projects/project-1.png",
     link: "https://example.com",
   },
   {
-    title: "Interactive Cards Portfolio",
+    title: "交互式卡片作品集",
     description:
-      'Step into the extraordinary world of my professional journey through the "Interactive Cards Portfolio" - an innovative and visually captivating platform that redefines the traditional portfolio experience. Ditching the conventional static layout, this portfolio leverages interactive cards to showcase my skills, projects, and personality in an engaging and dynamic manner.',
+      "这套交互式卡片作品集以创新且富有视觉吸引力的方式呈现我的专业历程。它摆脱传统静态布局，通过动态卡片生动展示我的技能、项目与个人特色。",
     image: "/projects/project-2.png",
     link: "https://example.com",
   },
   {
-    title: "Space Themed Website",
+    title: "太空主题网站",
     description:
-      'Embark on an interstellar journey with my "Space Themed Website", a mesmerizing space-themed website that invites you to explore the cosmic wonders beyond our world. Immerse yourself in an awe-inspiring digital experience that blends cutting-edge design with the mysteries of the universe.',
+      "进入这座迷人的太空主题网站，开启一场探索宇宙奇观的星际旅程。沉浸在融合前沿设计与宇宙奥秘的数字体验之中。",
     image: "/projects/project-3.png",
     link: "https://example.com",
   },
@@ -283,7 +283,7 @@ export const PROJECTS = [
 
 export const FOOTER_DATA = [
   {
-    title: "Community",
+    title: "社区",
     data: [
       {
         name: "YouTube",
@@ -303,7 +303,7 @@ export const FOOTER_DATA = [
     ],
   },
   {
-    title: "Social Media",
+    title: "社交媒体",
     data: [
       {
         name: "Instagram",
@@ -323,20 +323,20 @@ export const FOOTER_DATA = [
     ],
   },
   {
-    title: "About",
+    title: "关于",
     data: [
       {
-        name: "Become Sponsor",
+        name: "成为赞助者",
         icon: null,
         link: "https://youtube.com",
       },
       {
-        name: "Learning about me",
+        name: "了解我",
         icon: null,
         link: "https://example.com",
       },
       {
-        name: "Contact Me",
+        name: "联系我",
         icon: null,
         link: "mailto:contact@example.com",
       },
@@ -346,19 +346,19 @@ export const FOOTER_DATA = [
 
 export const NAV_LINKS = [
   {
-    title: "About me",
+    title: "关于我",
     link: "#about-me",
   },
   {
-    title: "Skills",
+    title: "技能",
     link: "#skills",
   },
   {
-    title: "Projects",
+    title: "项目",
     link: "#projects",
   },
 ] as const;
 
 export const LINKS = {
-  sourceCode: "https://github.com/sanidhyy/space-portfolio",
+  sourceCode: "https://github.com/zhuzhuyumeng/show",
 };
